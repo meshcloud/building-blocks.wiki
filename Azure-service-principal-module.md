@@ -1,6 +1,6 @@
 Set up azure service principal
 
-````
+````terraform
 data "azuread_client_config" "current" {}
 
 resource "azuread_application" "example" {
