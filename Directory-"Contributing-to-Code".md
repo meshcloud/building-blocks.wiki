@@ -1,1 +1,0 @@
-Please ensure you have read our Contributing page before going any further.
