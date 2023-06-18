@@ -1,4 +1,5 @@
-<img src="https://github.com/meshcloud/building-blocks/assets/96071919/0acdeac7-ed71-4e63-bb0a-fd5ed38f94cf" width="50" height="50">
+<img src="https://github.com/meshcloud/building-blocks/assets/96071919/0acdeac7-ed71-4e63-bb0a-fd5ed38f94cf" width="70" height="70">
+
 ## Building Block Wiki
 
 - Home
