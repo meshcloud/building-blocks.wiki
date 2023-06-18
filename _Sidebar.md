@@ -6,7 +6,7 @@
 - [User Guid](https://github.com/meshcloud/building-blocks/wiki/User%20Guid)
 - [Examples](https://github.com/meshcloud/building-blocks/wiki/Examples)
     - Azure
-        - [Deploy Azure Service Principal](https://github.com/meshcloud/building-blocks/wiki/[Examples] Deploy Azure service principal)
+        - [Deploy Azure Service Principal]("https://github.com/meshcloud/building-blocks/wiki/[Examples] Deploy Azure service principal")
     - GCP
     - AWS
 - [Contributing](https://github.com/meshcloud/building-blocks/wiki/Contributing)
