@@ -9,3 +9,4 @@
         - [Deploy azure spn](https://github.com/meshcloud/building-blocks/wiki/%5BExample%5D-Deploy-Azure-service-principal)
     - GCP
     - AWS
+- [Contributing](https://github.com/meshcloud/building-blocks/wiki/Contributing)
