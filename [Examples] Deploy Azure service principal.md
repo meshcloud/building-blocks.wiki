@@ -76,4 +76,4 @@ variable "spn_password_expiration" {
 ````
 
 2. Run `terraform output -json` to export required values
-3. Assign 'contributor role' on the desired scope
+3. Assign desired IAM role like 'contributor' on the required scope
