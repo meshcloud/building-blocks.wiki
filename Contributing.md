@@ -3,7 +3,7 @@
  By contributing you declaring that you grant us the rights to use your contribution.
 
  ## Making a Pull Request
- 1. Pulling the latest changes from the repo 
+ 1. Pull the latest changes from the repo 
  2. Create a new branch 
  3. Make sure your building block is living under the correct path and has a meaningful name
  4. Create a pull request
