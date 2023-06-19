@@ -7,5 +7,5 @@ They can stack on top of a tenant and other standardized building blocks to shap
 Building blocks follow the life cycle of a tenant as the workload does too.
 
 ## Next step
-Create your own building block
+[Start creating your own building block](https://github.com/meshcloud/building-blocks/wiki/how%20to%20create%20a%20building%20block%20based%20on%20a%20terraform%20code)
 
