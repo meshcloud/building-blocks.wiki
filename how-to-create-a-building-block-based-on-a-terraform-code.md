@@ -3,6 +3,8 @@ meshStack Version: 2023.7.0
 
 Here you can find a full example of how to create a building block block based on a Terraform module in this repository.
 
+## Creating the Building Block Definition
+
 1. In meshStack's **ADMIN AREA**, from the left sidebar scroll down until you find the **Building Block** section. Click on **"Create new Definition"**
 <img width="1728" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/ac07affe-16d9-4130-abad-6dbeef073fbc">
 
@@ -28,5 +30,23 @@ Note: If you want to add a private repository, you should enter the SSH address 
 <img width="1718" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/a3534b47-a3c5-4453-91d7-854f18c42348">
 
 6. In the next page, Add your outputs which will be shown in the output box in the tenant. Click on **Create Building Block**.
+Now that you made your building block definition you or your internal customers can add it to their tenants inside their project.
+to do so, do as follows:
 
-7. 
+## Add building block to a Tenant
+
+1. From the top bar, Navigate to your **Workspace**. Then inside your **Project** find the **Tenant** that you want to add the building block into and click on "**View more details**".
+
+<img width="1726" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/957e5e76-940b-4610-bd34-9e17fc040445">
+
+<img width="1717" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/abaa5f6c-92ce-47a7-9c8e-95bfd4c1bd7a">
+
+<img width="1721" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/73057dd2-6347-44bb-87ae-5458b0f6a13f">
+
+2. Click on **Building Blocks** tab, Then "**Add Building Block**"
+
+<img width="1723" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/ef463855-ad2b-4679-b823-b2e9507a899a">
+
+<img width="1727" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/2d795737-06e6-4a94-b6ef-9902909003e5">
+
+3. 
