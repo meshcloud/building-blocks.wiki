@@ -67,5 +67,4 @@ Find the Tenant that you have deployed the Building block into and Click on "Vie
 <img width="1712" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/78d72a23-16ec-42cd-918d-d1b6908e8c63">
 
 Then in the **Building Blocks** tab click on one the building blocks.
-<img width="1713" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/3625eb07-8620-4968-828f-b2dd30a6ebe9">
- 
+<img width="1695" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/bef478bd-9724-4130-a8cc-24581d8cfc69">
