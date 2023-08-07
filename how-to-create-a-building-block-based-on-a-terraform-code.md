@@ -45,8 +45,25 @@ to do so, do as follows:
 
 2. Click on **Building Blocks** tab, Then "**Add Building Block**"
 
-<img width="1723" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/ef463855-ad2b-4679-b823-b2e9507a899a">
+<img width="1725" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/7b009c05-d134-4f89-9021-1d19bee9e46b">
 
-<img width="1727" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/2d795737-06e6-4a94-b6ef-9902909003e5">
+<img width="1724" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/43688267-413c-43f5-9cd5-f1bae6daa387">
 
-3. 
+3. Click on the building block you have created, Enter a name for it. Click on **Done** and then **Save**.
+<img width="1716" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/1b805ddc-e34e-4923-8beb-28dee3e162a3">
+
+4. Then in **Building Blocks** tab you can see that your building block is being deployed (Creation Pending)
+<img width="1214" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/077b9478-1c9d-4244-b51e-ca78f82b7757">
+
+5. You can click on **View more details** to get more information like inputs and outputs of that Building Blocks.
+<img width="1711" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/1063e552-ebba-4870-b5fb-f23fe301aac6">
+
+6. If you want to view the **Terraform Logs** during the deployment, please navigate to the "Admin Area", and select "Tenants" from the left side bar. 
+<img width="1728" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/cc36929b-72f4-4203-8752-a372837a6cf7">
+
+Find the Tenant that you have deployed the Building block in and Click on "View more"
+<img width="1712" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/78d72a23-16ec-42cd-918d-d1b6908e8c63">
+
+Then in the **Building Blocks** tab click on one the building blocks.
+<img width="1713" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/3625eb07-8620-4968-828f-b2dd30a6ebe9">
+ 
