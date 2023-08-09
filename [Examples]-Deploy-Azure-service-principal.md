@@ -2,7 +2,7 @@
 
 ## Required Permissions
 
-Before start, Make sure you have the correct [API permissions](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/resources/service_principal.html#api-permissions) to create a service principal in Azure.
+Before you begin, please ensure that you have the necessary [API permissions](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/resources/service_principal.html#api-permissions) to create a service principal in Azure.
 
 ## Terraform Code
 
