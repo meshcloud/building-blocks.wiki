@@ -1,4 +1,10 @@
-## Set up an azure service principal required for deploying building block resources in azure
+# Set up an azure service principal required for deploying building block resources in azure
+
+## Required Permissions
+
+Before start, Make sure you have the correct [API permissions](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/resources/service_principal.html#api-permissions) to create a service principal in Azure.
+
+## Terraform Code
 
 1. Execute the following terraform module (also available as a building block under [azure\azuread\service-principal](https://github.com/meshcloud/Building-Blocks/tree/main/azure/modules/terraform/azure-ad/service-principal))
 
