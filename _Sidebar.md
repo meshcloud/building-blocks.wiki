@@ -5,6 +5,7 @@
 - [Home](https://github.com/meshcloud/building-blocks/wiki)
 - [User Guid](https://github.com/meshcloud/building-blocks/wiki/User%20Guid)
     - [how to create a building block based on a terraform code](https://github.com/meshcloud/building-blocks/wiki/how%20to%20create%20a%20building%20block%20based%20on%20a%20terraform%20code)
+    - [Setting up the Backend for the terraform state file](https://github.com/meshcloud/building-blocks/wiki/Setting%20up%20the%20Backend%20for%20terraform%20state)
 - [Examples](https://github.com/meshcloud/building-blocks/wiki/Examples)
     - Azure
         - [Deploy Azure Service Principal](https://github.com/meshcloud/building-blocks/wiki/%5BExamples%5D%20Deploy%20Azure%20service%20principal)
