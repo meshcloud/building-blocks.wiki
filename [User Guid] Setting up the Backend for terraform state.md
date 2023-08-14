@@ -20,11 +20,11 @@ Depending on your provider, you can leverage one of the following Terraform modu
 4. Clone the building block repository with ``` git clone https://github.com/meshcloud/building-blocks.git ```
 
 5. Navigate to the following path based on your environment:
-    - [Azure Storage account](https://github.com/meshcloud/building-blocks/tree/main/azure/terraform/storage/azure-storage-account): azure/terraform/storage/azure-storage-account
+    - [Azure Storage account](https://github.com/meshcloud/building-blocks/tree/main/azure/terraform/storage/azure-storage-account): "/azure/terraform/storage/azure-storage-account"
     
-    - [AWS S3 Bucket]():
+    - [AWS S3 Bucket](https://github.com/meshcloud/building-blocks/tree/main/aws/terraform/storage/s3-bucket): "/aws/terraform/storage/s3-bucket"
 
-    - [GCS Bucket](https://github.com/meshcloud/building-blocks/tree/main/gcp/terraform/storage-bucket): /gcp/terraform/storage-bucket
+    - [GCS Bucket](https://github.com/meshcloud/building-blocks/tree/main/gcp/terraform/storage/storage-bucket): "/gcp/terraform/storage/storage-bucket"
 
 6. login to your environment from the CLI (e.g. for azure ```az login```)
 7. run ```terraform init```, ```terraform plan``` and ```terraform apply``` to deploy the storage account
