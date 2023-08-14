@@ -3,11 +3,11 @@
 
 Before embark on your journey with the building blocks, unlocking a vast realm of possibilities and unveiling the wonders it holds for you, you need to setup a storage to hold your terraform state file.
 
-Based on your provider you can leverage one of the following terraform modules to create your storage account.
+Depending on your provider, you can leverage one of the following Terraform modules to create your storage account.
 
 ## Requirements
 
-1. A cloud shell in Azure/GCP or web shell in AWS, Or local machine with Terraform installed. 
+1. A cloud shell in Azure/GCP or web shell in AWS, or local machine with Terraform installed. 
     - You can use [this link](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/install-cli) to install terraform based on your OS.
 
 2. Install your cloud provider's CLI with one of the following link:
@@ -15,25 +15,17 @@ Based on your provider you can leverage one of the following terraform modules t
     - AWS: [Install or update the latest version of the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
     - GCP: [Install the gcloud CLI](https://cloud.google.com/sdk/docs/install)
 
-3. Create a **main.tf** file and copy over one of the following terraform codes:
-    - Azure:
-    **main.tf**
-    ```
+3. Make sure that **git** is also installed on your machine. check out this [link](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
-    ```
+4. Clone the building block repository with ``` git clone https://github.com/meshcloud/building-blocks.git ```
 
-    - AWS:
-    **main.tf**
-    ```
+5. Navigate to the following path based on your environment:
+    - [Azure Storage account](https://github.com/meshcloud/building-blocks/tree/main/azure/terraform/storage/azure-storage-account): azure/terraform/storage/azure-storage-account
+    
+    - [AWS S3 Bucket]():
 
-    ```
+    - [GCS Bucket](https://github.com/meshcloud/building-blocks/tree/main/gcp/terraform/storage-bucket): /gcp/terraform/storage-bucket
 
-    - GCP:
-    **main.tf**
-    ```
-
-    ```
-
-4. login to your environment from the CLI (e.g. for azure ```az login```)
-5. run ```terraform init```, ```terraform plan``` and ```terraform apply``` to deploy the storage account
-6. save the ouputs and insert them respectively in the **backend.tf** file as it discussed in [this wiki page]()
+6. login to your environment from the CLI (e.g. for azure ```az login```)
+7. run ```terraform init```, ```terraform plan``` and ```terraform apply``` to deploy the storage account
+8. save the ouputs and insert them respectively in the **backend.tf** file as it discussed in [this wiki page]()
