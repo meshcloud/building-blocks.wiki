@@ -8,7 +8,7 @@ Depending on your provider, you can leverage one of the following Terraform modu
 ## Requirements
 
 1. A cloud shell in Azure/GCP or web shell in AWS, or local machine with Terraform installed. 
-    - You can use [this link](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/install-cli) to install terraform based on your OS.
+    - You can use this [link](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/install-cli) to install terraform based on your OS.
 
 2. Install your cloud provider's CLI with one of the following link:
     - Azure: [How to install the Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli)
