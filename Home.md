@@ -15,15 +15,15 @@ Building blocks is becomming the new universal primitive for assembling landing 
 <img width="1047" alt="image" src="https://github.com/meshcloud/Building-Blocks/assets/96071919/176ef530-ab73-4c4e-9f13-8ee681eb68c1">
 
 ## At a glance, Building blocks:
-- have inputs and outputs, forming a building-block-graph tracking dependencies between blocks
-- can directly attach to cloud tenants
-- are mandatory and optional parts that form a landing zone 
-- provide multiple implementation options:
+- Have inputs and outputs, forming a building-block-graph tracking dependencies between blocks
+- Can directly attach to cloud tenants
+- Are mandatory and optional parts that form a landing zone 
+- Provide multiple implementation options:
   - meshStack will include out-of-the-box support for terraform modules
   - “manual” building blocks enable incremental automation starting from a GUI-based manual process
   - platform engineers can implement custom blocks using on an external block-runner API
-- are aware of their desired and actual state in a tenant
-- Building blocks follow the life cycle of a tenant as the workload does too.
+- Are aware of their desired and actual state in a tenant
+- Follow the life cycle of a tenant as the workload does too.
 
 ## Advantages of Building Blocks
 - Application teams have easy self-service access to best practice building blocks as part of transparent landing zones or via the marketplace 
