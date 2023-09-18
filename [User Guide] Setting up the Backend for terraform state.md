@@ -34,6 +34,7 @@ Depending on your provider, you can leverage one of the following Terraform modu
 Here you can find an example of how to create a backend.tf file
 1. Copy one of these examples over to a new backend.tf file. Change the required parameters with the values of storage account which you already have in your environment or just created with the help of the previous section.
 2. Either put this backend.tf file inside you terraform module folder or upload it as an static file input along with the other inputs inside your Building Block definition.
+3. Make sure to include necessary credentials required for accessing the storage account. For instance, for a storage account in Azure you can add "ARM_CLIENT_ID" and "ARM_CLIENT_SECRET" of the Service Principal as an Environment Variable.
 
 ### AWS S3 Bucket
 ```
