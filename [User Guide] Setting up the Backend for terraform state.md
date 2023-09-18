@@ -29,3 +29,43 @@ Depending on your provider, you can leverage one of the following Terraform modu
 6. login to your environment from the CLI (e.g. for azure ```az login```)
 7. run ```terraform init```, ```terraform plan``` and ```terraform apply``` to deploy the storage account
 8. save the ouputs and insert them respectively in the **backend.tf** file as it discussed in [this wiki page]()
+
+## How to configure **backend.tf** file for these providers
+Here you can find an example of how to create a backend.tf file
+1. Copy one of these examples over to a new backend.tf file. Change the required parameters with the values of storage account which you already have in your environment or just created with the help of the previous section.
+2. Either put this backend.tf file inside you terraform module folder or upload it as an static file input along with the other inputs inside your Building Block definition.
+
+### AWS S3 Bucket
+```
+terraform {
+  backend "s3" {
+    bucket = "<bucket name>"
+    key    = "<Prefix of the state file name>"
+    region = "<Location name>"
+  }
+}
+```
+### Azure storage account:
+```
+terraform {
+  backend "azurerm" {
+    tenant_id            = "<Tenant ID>"
+    subscription_id      = "<Subscription ID>"
+    resource_group_name  = "<Name of the resource group holding the state file>"
+    storage_account_name = "<Name of the Storage account holding the state file>"
+    container_name       = "<Name of the Container holding the state file>"
+    key                  = "<Prefix of the state file name>"
+  }
+}
+```
+
+### GCS Bucket
+```
+terraform {
+  backend "gcs" {
+    bucket  = "<Name of the bucket holding the state file>"
+    credentials = Local path to Google Cloud Platform account credentials in JSON format
+    prefix  = "<Prefix of the state file name>"
+  }
+}
+```
