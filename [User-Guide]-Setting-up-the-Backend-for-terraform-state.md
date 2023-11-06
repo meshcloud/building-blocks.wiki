@@ -33,8 +33,13 @@ Depending on your provider, you can leverage one of the following Terraform modu
 ## How to configure **backend.tf** file for these providers
 Here you can find an example of how to create a backend.tf file
 1. Copy one of these examples over to a new backend.tf file. Change the required parameters with the values of the storage account that you already have in your environment or just created with the help of the previous section.
-2. Either put this backend.tf file inside your terraform module folder or upload it as a static file input along with the other inputs inside your Building Block definition.
+2. Either put this backend.tf file inside your terraform module folder or upload it as a static file input along with the other inputs inside your Building Block definition. 
 3. Make sure to include the necessary credentials required for accessing the storage account. For instance, for a storage account in Azure, you can add "ARM_CLIENT_ID" and "ARM_CLIENT_SECRET" of the Service Principal as an Environment Variable.
+
+**Important:** When making use of an input parameter of type "File," it's important to note that the "Name" you assign to the input parameter will be used as the filename for the uploaded file. For example, if your Terraform code references a credential file as "key.json" in your terraform code, you should use the exact same name in your input "Name" field.
+
+<img width="700" alt="image" src="https://github.com/meshcloud/building-blocks/assets/96071919/102b3057-8e72-4f22-a857-90d7cd7ff544">
+
 
 ### AWS S3 Bucket
 ```
